@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+faceproj/
+
+# Models (large files)
+*.pt
+*.dat
+*.yml
+
+# Images (optional)
+images/
+
+# OS
+.DS_Store
+Thumbs.db
